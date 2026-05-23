@@ -1,0 +1,49 @@
+# ==========================================
+# 📦 DEPENDENCIES & BUILDS (Backend & Frontend)
+# ==========================================
+**/node_modules/
+**/dist/
+**/dist-ssr/
+**/build/
+**/.next/
+**/.nuxt/
+
+# ==========================================
+# 🔑 ENVIRONMENT VARIABLES (Maxfiy parollar)
+# ==========================================
+**/.env
+**/.env.*
+**/*.local
+
+# ==========================================
+# 📝 LOGS (Tizim jurnallari)
+# ==========================================
+**/logs/
+**/*.log
+**/npm-debug.log*
+**/yarn-debug.log*
+**/yarn-error.log*
+**/pnpm-debug.log*
+**/lerna-debug.log*
+
+# ==========================================
+# 🛠 IDE & SYSTEM FILES (Dasturlar fayllari)
+# ==========================================
+**/.vscode/*
+!**/.vscode/extensions.json
+**/.idea/
+**/.DS_Store
+**/Thumbs.db
+**/*.suo
+**/*.ntvs*
+**/*.njsproj
+**/*.sln
+**/*.sw?
+
+# ==========================================
+# 🗄 DATABASE & OTHERS (Prisma / Temp)
+# ==========================================
+**/prisma/migrations/
+**/coverage/
+**/tmp/
+**/temp/
